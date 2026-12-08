@@ -5,8 +5,11 @@
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head><body>
 <script type="module">
-import {start} from './engine.js?v=3';
-import {EX,DAYS} from './exercises.js?v=3';
+import {start} from './engine.js?v=4';
+import {EX,DAYS} from './exercises.js?v=4';
+// Latest logged numbers to beat (Dec 8): bird dog 20 per side
+Object.assign(EX.birddog,{reps:20,sets:1,sub:'1 × 20 per side · 3 sec hold'});
+try{if(!localStorage.getItem('mig:bd20')){const k='pace:birddog',c=JSON.parse(localStorage.getItem(k)||'null');if(c){c.reps=20;c.sets=1;localStorage.setItem(k,JSON.stringify(c));}localStorage.setItem('mig:bd20','1');}}catch(e){}
 start(EX,DAYS);
 </script>
 </body></html>
